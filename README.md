@@ -1,24 +1,27 @@
-# LiveCenterPro Isa • Atualizações para Windows
+# LiveCenterPro Isa • Atualização 06
 
-Canal de distribuição para quem já tem o LiveCenterPro Isa instalado em C:\LiveCenterPro.
+Para quem já possui o LiveCenterPro Isa instalado no Windows.
 
-## Atualização 05
+## Novidades
 
-Se já usa a versão 04 pública, abra Área do responsável → Verificar atualizações → Instalar atualização assinada. Feche o Streamlabs antes e reinicie a central depois.
+- CONFIG ADM com seis categorias para som e avatar, cenas, abertura automática, backup e migração, diagnóstico e atualizações.
+- Ativar ajuda mostra o próximo passo. Mostrar onde localiza o controle destacado. Desativar ajuda oculta o guia. A escolha fica salva no navegador.
+- Acentuação corrigida nas mensagens de atualização recebidas do canal 04.
+- As cenas, mídias, permissões, calibração e o PIN existentes ficam preservados.
 
-## Conectar ao canal público
+## Atualizar pelo painel da versão 04 pública ou 05
 
-1. Baixe [Isa-Atualizacao-05.zip](https://github.com/cybertectoolsbr/LiveCenterPro-Updates/releases/download/v05/Isa-Atualizacao-05.zip) para a versão 02, 03 ou 04 anterior ao canal público.
-2. Feche o Streamlabs, o PNGTuber e a central pelo ícone ao lado do relógio.
-3. Extraia o ZIP em outra pasta e abra Atualizar-Isa.cmd. Mantenha os três arquivos juntos.
-4. Abra LiveCenterPro-Isa.exe. Em Área do responsável, clique em Verificar atualizações.
+Feche o Streamlabs também na bandeja. Entre na Área do responsável, clique em Verificar atualizações e em Instalar atualização assinada. Ao concluir, encerre a central pelo ícone ao lado do relógio e abra LiveCenterPro-Isa.exe novamente. Na versão 06, use CONFIG ADM → Atualizações e atalhos.
 
-O painel consulta a última versão estável sem login. A instalação exige confirmação. Não reimporte as coleções.
+## Alternativa manual
 
-O arquivo LiveCenterPro-Isa.lcp contém os componentes assinados que o painel verifica antes de instalar. O ZIP inicial contém também o verificador. Confira o SHA-256 do ZIP antes de executar. A assinatura interna não equivale a uma assinatura Authenticode do Windows.
+1. Baixe [Isa-Atualizacao-06.zip](https://github.com/cybertectoolsbr/LiveCenterPro-Updates/releases/download/v06/Isa-Atualizacao-06.zip).
+2. Feche o Streamlabs, o PNGTuber e a central.
+3. Extraia tudo em uma pasta separada e execute Atualizar-Isa.cmd.
+4. Abra LiveCenterPro-Isa.exe. Não reimporte as coleções.
 
-SHA-256 do ZIP inicial
+O painel confere a assinatura do arquivo LiveCenterPro-Isa.lcp antes de instalar. O ZIP inclui o verificador. A assinatura interna não equivale a uma assinatura Authenticode do Windows.
 
-    A83C937521ECDB9410D4EAFD35711955A25EF2C1C54EBFE97FB76474F4FBCB4F
+SHA-256 do ZIP
 
-Esta atualização não inclui a instalação completa, perfis, coleções, músicas ou mídias.
+    C989C4662AB0A585DD755D90BE6159CE0084FF28F0DBFE17140D70E7CB6EEA21
